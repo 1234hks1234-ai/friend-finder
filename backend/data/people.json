@@ -1,0 +1,574 @@
+{
+    "people": [
+        {
+            "id": "p01",
+            "name": "Amina Rao",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p02",
+            "name": "Bilal Chen",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p03",
+            "name": "Carla Mendes",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p04",
+            "name": "Dev Patel",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p05",
+            "name": "Elif Yilmaz",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p06",
+            "name": "Farid Haddad",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p07",
+            "name": "Grace Okoye",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p08",
+            "name": "Hiro Tanaka",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p09",
+            "name": "Ines Costa",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p10",
+            "name": "Jonas Weber",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p11",
+            "name": "Kavya Nair",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p12",
+            "name": "Leo Martin",
+            "department": "Computer Science"
+        },
+        {
+            "id": "p13",
+            "name": "Mira Kapoor",
+            "department": "Business"
+        },
+        {
+            "id": "p14",
+            "name": "Noah Brooks",
+            "department": "Business"
+        },
+        {
+            "id": "p15",
+            "name": "Omar Siddiqui",
+            "department": "Business"
+        },
+        {
+            "id": "p16",
+            "name": "Priya Menon",
+            "department": "Business"
+        },
+        {
+            "id": "p17",
+            "name": "Quinn Foster",
+            "department": "Business"
+        },
+        {
+            "id": "p18",
+            "name": "Rosa Alvarez",
+            "department": "Business"
+        },
+        {
+            "id": "p19",
+            "name": "Sami Karim",
+            "department": "Business"
+        },
+        {
+            "id": "p20",
+            "name": "Tara Nguyen",
+            "department": "Business"
+        },
+        {
+            "id": "p21",
+            "name": "Uma Reddy",
+            "department": "Business"
+        },
+        {
+            "id": "p22",
+            "name": "Victor Lopez",
+            "department": "Business"
+        },
+        {
+            "id": "p23",
+            "name": "Wen Li",
+            "department": "Business"
+        },
+        {
+            "id": "p24",
+            "name": "Xena Park",
+            "department": "Design"
+        },
+        {
+            "id": "p25",
+            "name": "Yusuf Demir",
+            "department": "Design"
+        },
+        {
+            "id": "p26",
+            "name": "Zara Ahmed",
+            "department": "Design"
+        },
+        {
+            "id": "p27",
+            "name": "Alba Rossi",
+            "department": "Design"
+        },
+        {
+            "id": "p28",
+            "name": "Bruno Silva",
+            "department": "Design"
+        },
+        {
+            "id": "p29",
+            "name": "Chloe Dubois",
+            "department": "Design"
+        },
+        {
+            "id": "p30",
+            "name": "Dario Conti",
+            "department": "Design"
+        },
+        {
+            "id": "p31",
+            "name": "Esha Verma",
+            "department": "Design"
+        },
+        {
+            "id": "p32",
+            "name": "Felix Novak",
+            "department": "Design"
+        },
+        {
+            "id": "p33",
+            "name": "Gita Sharma",
+            "department": "Design"
+        },
+        {
+            "id": "p34",
+            "name": "Hana Sato",
+            "department": "Music"
+        },
+        {
+            "id": "p35",
+            "name": "Ivan Petrov",
+            "department": "Music"
+        },
+        {
+            "id": "p36",
+            "name": "Jade Collins",
+            "department": "Music"
+        },
+        {
+            "id": "p37",
+            "name": "Kofi Mensah",
+            "department": "Music"
+        }
+    ],
+    "friendships": [
+        {
+            "a": "p01",
+            "b": "p02",
+            "closeness": 9
+        },
+        {
+            "a": "p01",
+            "b": "p03",
+            "closeness": 8
+        },
+        {
+            "a": "p01",
+            "b": "p04",
+            "closeness": 7
+        },
+        {
+            "a": "p02",
+            "b": "p03",
+            "closeness": 6
+        },
+        {
+            "a": "p02",
+            "b": "p05",
+            "closeness": 8
+        },
+        {
+            "a": "p03",
+            "b": "p04",
+            "closeness": 10
+        },
+        {
+            "a": "p03",
+            "b": "p06",
+            "closeness": 5
+        },
+        {
+            "a": "p04",
+            "b": "p05",
+            "closeness": 6
+        },
+        {
+            "a": "p04",
+            "b": "p07",
+            "closeness": 4
+        },
+        {
+            "a": "p05",
+            "b": "p06",
+            "closeness": 9
+        },
+        {
+            "a": "p06",
+            "b": "p07",
+            "closeness": 7
+        },
+        {
+            "a": "p07",
+            "b": "p08",
+            "closeness": 8
+        },
+        {
+            "a": "p08",
+            "b": "p09",
+            "closeness": 6
+        },
+        {
+            "a": "p08",
+            "b": "p10",
+            "closeness": 5
+        },
+        {
+            "a": "p09",
+            "b": "p10",
+            "closeness": 9
+        },
+        {
+            "a": "p09",
+            "b": "p11",
+            "closeness": 7
+        },
+        {
+            "a": "p10",
+            "b": "p11",
+            "closeness": 6
+        },
+        {
+            "a": "p11",
+            "b": "p12",
+            "closeness": 9
+        },
+        {
+            "a": "p12",
+            "b": "p08",
+            "closeness": 4
+        },
+        {
+            "a": "p12",
+            "b": "p10",
+            "closeness": 3
+        },
+        {
+            "a": "p01",
+            "b": "p05",
+            "closeness": 5
+        },
+        {
+            "a": "p02",
+            "b": "p04",
+            "closeness": 3
+        },
+        {
+            "a": "p13",
+            "b": "p14",
+            "closeness": 9
+        },
+        {
+            "a": "p13",
+            "b": "p16",
+            "closeness": 10
+        },
+        {
+            "a": "p13",
+            "b": "p15",
+            "closeness": 7
+        },
+        {
+            "a": "p14",
+            "b": "p15",
+            "closeness": 8
+        },
+        {
+            "a": "p14",
+            "b": "p17",
+            "closeness": 6
+        },
+        {
+            "a": "p15",
+            "b": "p16",
+            "closeness": 5
+        },
+        {
+            "a": "p16",
+            "b": "p17",
+            "closeness": 8
+        },
+        {
+            "a": "p16",
+            "b": "p18",
+            "closeness": 4
+        },
+        {
+            "a": "p17",
+            "b": "p18",
+            "closeness": 9
+        },
+        {
+            "a": "p17",
+            "b": "p19",
+            "closeness": 5
+        },
+        {
+            "a": "p18",
+            "b": "p19",
+            "closeness": 7
+        },
+        {
+            "a": "p18",
+            "b": "p20",
+            "closeness": 6
+        },
+        {
+            "a": "p19",
+            "b": "p20",
+            "closeness": 8
+        },
+        {
+            "a": "p19",
+            "b": "p21",
+            "closeness": 4
+        },
+        {
+            "a": "p20",
+            "b": "p21",
+            "closeness": 9
+        },
+        {
+            "a": "p20",
+            "b": "p22",
+            "closeness": 5
+        },
+        {
+            "a": "p21",
+            "b": "p22",
+            "closeness": 7
+        },
+        {
+            "a": "p21",
+            "b": "p23",
+            "closeness": 6
+        },
+        {
+            "a": "p22",
+            "b": "p23",
+            "closeness": 8
+        },
+        {
+            "a": "p14",
+            "b": "p16",
+            "closeness": 3
+        },
+        {
+            "a": "p24",
+            "b": "p25",
+            "closeness": 9
+        },
+        {
+            "a": "p24",
+            "b": "p26",
+            "closeness": 7
+        },
+        {
+            "a": "p25",
+            "b": "p26",
+            "closeness": 8
+        },
+        {
+            "a": "p25",
+            "b": "p27",
+            "closeness": 5
+        },
+        {
+            "a": "p26",
+            "b": "p27",
+            "closeness": 9
+        },
+        {
+            "a": "p26",
+            "b": "p28",
+            "closeness": 4
+        },
+        {
+            "a": "p27",
+            "b": "p28",
+            "closeness": 7
+        },
+        {
+            "a": "p27",
+            "b": "p29",
+            "closeness": 6
+        },
+        {
+            "a": "p28",
+            "b": "p29",
+            "closeness": 8
+        },
+        {
+            "a": "p28",
+            "b": "p30",
+            "closeness": 5
+        },
+        {
+            "a": "p29",
+            "b": "p30",
+            "closeness": 9
+        },
+        {
+            "a": "p29",
+            "b": "p31",
+            "closeness": 4
+        },
+        {
+            "a": "p30",
+            "b": "p31",
+            "closeness": 7
+        },
+        {
+            "a": "p30",
+            "b": "p32",
+            "closeness": 6
+        },
+        {
+            "a": "p31",
+            "b": "p32",
+            "closeness": 8
+        },
+        {
+            "a": "p31",
+            "b": "p33",
+            "closeness": 5
+        },
+        {
+            "a": "p32",
+            "b": "p33",
+            "closeness": 9
+        },
+        {
+            "a": "p33",
+            "b": "p24",
+            "closeness": 3
+        },
+        {
+            "a": "p24",
+            "b": "p27",
+            "closeness": 2
+        },
+        {
+            "a": "p03",
+            "b": "p13",
+            "closeness": 9
+        },
+        {
+            "a": "p04",
+            "b": "p16",
+            "closeness": 1
+        },
+        {
+            "a": "p18",
+            "b": "p24",
+            "closeness": 7
+        },
+        {
+            "a": "p08",
+            "b": "p27",
+            "closeness": 2
+        },
+        {
+            "a": "p34",
+            "b": "p35",
+            "closeness": 9
+        },
+        {
+            "a": "p34",
+            "b": "p36",
+            "closeness": 7
+        },
+        {
+            "a": "p35",
+            "b": "p36",
+            "closeness": 8
+        },
+        {
+            "a": "p36",
+            "b": "p37",
+            "closeness": 5
+        },
+        {
+            "a": "p34",
+            "b": "p37",
+            "closeness": 4
+        },
+        {
+            "a": "p03",
+            "b": "p09",
+            "closeness": 7
+        },
+        {
+            "a": "p05",
+            "b": "p34",
+            "closeness": 7
+        },
+        {
+            "a": "p11",
+            "b": "p04",
+            "closeness": 5
+        },
+        {
+            "a": "p16",
+            "b": "p06",
+            "closeness": 7,
+            "isNew": true
+        },
+        {
+            "a": "p02",
+            "b": "p09",
+            "closeness": 9,
+            "isNew": true
+        },
+        {
+            "a": "p13",
+            "b": "p09",
+            "closeness": 9,
+            "isNew": true
+        }
+    ]
+}

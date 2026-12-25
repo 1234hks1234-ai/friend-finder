@@ -1,0 +1,328 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* ==============================
+   1. GLOBAL THEME
+================================ */
+
+:root {
+  font-family: 'Inter', sans-serif;
+
+  /* Main colours */
+  --bg-main: #080811;
+  --bg-card: #121225;
+  --bg-glass: #1A1F33;
+  --border: #393052;
+
+  /* Text */
+  --text-main: #F5F3FF;
+  --text-secondary: #A6A0C5;
+
+  /* Accent colours */
+  --violet: #8B5CF6;
+  --pink: #EC4899;
+
+  /* Status colours */
+  --success: #2DD4A7;
+  --warning: #FFB547;
+
+  /* Glass effect */
+  --glass-bg: rgba(26, 31, 51, 0.55);
+  --glass-border: rgba(139, 92, 246, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  color: var(--text-main);
+
+  background:
+    radial-gradient(
+      ellipse at 15% 15%,
+      rgba(139, 92, 246, 0.16),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(236, 72, 153, 0.13),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #080811,
+      #0B0A1B,
+      #100B20
+    );
+
+  background-attachment: fixed;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+/* ==============================
+   2. BACKGROUND GLOW BLOBS
+================================ */
+
+.background-glow {
+  position: fixed;
+
+  width: 450px;
+  height: 450px;
+
+  border-radius: 50%;
+
+  filter: blur(150px);
+  opacity: 0.35;
+
+  pointer-events: none;
+  z-index: 0;
+}
+
+.violet-glow {
+  background: var(--violet);
+  top: -120px;
+  left: 5%;
+}
+
+.pink-glow {
+  background: var(--pink);
+  right: 5%;
+  top: 180px;
+}
+
+/* ==============================
+   3. GLASS CARDS
+================================ */
+
+.glass-card {
+  background: var(--glass-bg);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    0 0 24px rgba(139, 92, 246, 0.08);
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(236, 72, 153, 0.4);
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.45),
+    0 0 28px rgba(139, 92, 246, 0.18);
+}
+
+/* ==============================
+   4. GRADIENT BUTTONS
+================================ */
+
+.gradient-button {
+  background: linear-gradient(
+    135deg,
+    var(--violet),
+    var(--pink)
+  );
+
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+
+  box-shadow:
+    0 4px 18px rgba(139, 92, 246, 0.25);
+
+  transition:
+    transform 200ms ease,
+    filter 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.gradient-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+
+  box-shadow:
+    0 6px 24px rgba(236, 72, 153, 0.3);
+}
+
+/* ==============================
+   5. TEXT STYLES
+================================ */
+
+.secondary-text {
+  color: var(--text-secondary);
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-main);
+}
+
+/* ==============================
+   6. STATUS COLOURS
+================================ */
+
+.success-text {
+  color: var(--success);
+}
+
+.warning-text {
+  color: var(--warning);
+}
+
+.violet-text {
+  color: var(--violet);
+}
+
+.pink-text {
+  color: var(--pink);
+}
+
+/* ==============================
+   7. INPUT FIELDS
+================================ */
+
+input,
+select,
+textarea {
+  color: var(--text-main);
+  background: rgba(18, 18, 37, 0.8);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--violet);
+
+  box-shadow:
+    0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+/* ==============================
+   8. SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    var(--violet),
+    var(--pink)
+  );
+
+  border-radius: 10px;
+}
+
+/* ==============================
+   9. ACCESSIBILITY
+================================ */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
+}
+
+/* ==============================
+   10. RESPONSIVE MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Mobile responsiveness fixes */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+#root {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    overflow-wrap: anywhere;
+    max-width: 100%;
+  }
+
+  p {
+    overflow-wrap: anywhere;
+  }
+
+  button,
+  input,
+  select {
+    max-width: 100%;
+  }
+
+  .glass-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
